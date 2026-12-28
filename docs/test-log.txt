@@ -1,0 +1,33 @@
+$ ./gradlew clean test
+> Task :score:clean
+> Task :score-by-ai:clean
+> Task :score:compileJava
+> Task :score:processResources NO-SOURCE
+> Task :score:classes
+> Task :score:compileTestJava
+> Task :score:processTestResources
+> Task :score:testClasses
+
+> Task :score:test
+
+CucumberTest > 팀 득점 > 득점하면 바뀐 점수를 알린다 PASSED
+
+CucumberTest > 팀 득점 > 0점은 득점으로 인정하지 않는다 PASSED
+
+> Task :score-by-ai:compileJava
+> Task :score-by-ai:processResources NO-SOURCE
+> Task :score-by-ai:classes
+> Task :score-by-ai:compileTestJava
+> Task :score-by-ai:processTestResources
+> Task :score-by-ai:testClasses
+
+> Task :score-by-ai:test
+
+CucumberTest > 팀 득점 > 득점하면 바뀐 점수를 알린다 PASSED
+
+CucumberTest > 팀 득점 > 0점은 득점으로 인정하지 않는다 PASSED
+
+CucumberTest > 팀 득점 > 음수 점수는 득점으로 인정하지 않는다 PASSED
+
+BUILD SUCCESSFUL in 2s
+10 actionable tasks: 10 executed
